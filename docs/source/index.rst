@@ -22,7 +22,7 @@ ycleptic
 .. image:: _static/ycleptic-banner.jpg
    :alt: A robot whose body is a giant yellow exclamation point stands trick-or-treating on a lamplit porch on Halloween night, waving one jointed metal hand and carrying a jack-o'-lantern pail of candy in the other, with carved pumpkins on the steps and a full moon behind the trees.
    :align: center
-   :width: 360px
+   :width: 100%
 
 **Ycleptic** (ee-KLEP-tic) turns a single, structured YAML file into a self-documenting configuration system for your Python application.  From one schema file you get three things at once: validation of a user's config (with defaults, allowed value ``choices``, and required parameters), an automatically generated RST/Sphinx documentation tree, and an interactive help explorer for your users.  Because the schema is data rather than Python code, editing that one file keeps validation, documentation, and help in lockstep.
 

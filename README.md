@@ -2,6 +2,8 @@
 > Self-documenting YAML configuration for Python applications
 
 [![PyPI](https://img.shields.io/pypi/v/ycleptic)](https://pypi.org/project/ycleptic/)
+[![conda-forge](https://img.shields.io/conda/vn/conda-forge/ycleptic)](https://anaconda.org/conda-forge/ycleptic)
+[![PyPI downloads](https://img.shields.io/pypi/dm/ycleptic)](https://pypi.org/project/ycleptic/)
 [![Python versions](https://img.shields.io/pypi/pyversions/ycleptic)](https://pypi.org/project/ycleptic/)
 [![CI](https://github.com/cameronabrams/ycleptic/actions/workflows/ci.yaml/badge.svg)](https://github.com/cameronabrams/ycleptic/actions/workflows/ci.yaml)
 [![Documentation Status](https://readthedocs.org/projects/ycleptic/badge/?version=latest)](https://ycleptic.readthedocs.io/en/latest/?badge=latest)
@@ -91,6 +93,12 @@ yclept config-help mypackage/data/base.yaml
 
 ```bash
 pip install ycleptic
+```
+
+or from conda-forge:
+
+```bash
+conda install -c conda-forge ycleptic
 ```
 
 ## Documentation

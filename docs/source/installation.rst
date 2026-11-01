@@ -7,6 +7,12 @@ To use ``Ycleptic``, install it from PyPI:
 
    $ pip install ycleptic
 
+It is also on `conda-forge <https://anaconda.org/conda-forge/ycleptic>`_:
+
+.. code-block:: bash
+
+   $ conda install -c conda-forge ycleptic
+
 If you want a bleeding-edge, potentially unstable version, or you just want the source code, you can clone it from GitHub:
 
 .. code-block:: bash

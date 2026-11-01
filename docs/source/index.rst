@@ -1,11 +1,17 @@
 ycleptic
 ========
 
-|pypi| |pyversions| |ci| |docs| |license|
+|pypi| |conda| |downloads| |pyversions| |ci| |docs| |license|
 
 .. |pypi| image:: https://img.shields.io/pypi/v/ycleptic
    :target: https://pypi.org/project/ycleptic/
    :alt: PyPI version
+.. |conda| image:: https://img.shields.io/conda/vn/conda-forge/ycleptic
+   :target: https://anaconda.org/conda-forge/ycleptic
+   :alt: conda-forge version
+.. |downloads| image:: https://img.shields.io/pypi/dm/ycleptic
+   :target: https://pypi.org/project/ycleptic/
+   :alt: PyPI downloads per month
 .. |pyversions| image:: https://img.shields.io/pypi/pyversions/ycleptic
    :target: https://pypi.org/project/ycleptic/
    :alt: Supported Python versions

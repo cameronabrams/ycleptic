@@ -9,11 +9,10 @@ authors = [
 ]
 description = "A YAML-format configuration generator"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = {file = "LICENSE"}
 classifiers = [
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
@@ -56,6 +55,6 @@ ignore = ["E741"]
 quote-style = "single"
 
 [tool.mypy]
-# 3.10 is mypy's lowest supported target; the package itself still runs on 3.9.
+# 3.10 is both mypy's lowest supported target and the package's own floor.
 python_version = "3.10"
 ignore_missing_imports = true

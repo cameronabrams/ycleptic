@@ -135,10 +135,17 @@ read and write fixture files by bare filename; several test outputs there are
 gitignored. `tests/test_set/test_package/` is a miniature installable package
 used to exercise `make-doc` against a realistic app layout.
 
-CI (`.github/workflows/ci.yaml`) runs pytest on Python 3.9–3.14 plus a lint job.
-The floor is **3.9**, so no `match`, no PEP 604 unions at runtime — every module that
-needs a modern annotation carries `from __future__ import annotations` and
-relies on it.
+CI (`.github/workflows/ci.yaml`) runs pytest on Python 3.10–3.14 plus a lint job.
+The floor is **3.10** (3.9 dropped at 2.6.0, EOL since October 2025), so `match`
+and a runtime PEP 604 `X | Y` union are both available now — but check the floor
+before reaching for anything newer than 3.10, not the latest leg of the matrix.
+
+Every module still carries `from __future__ import annotations`. At a 3.10 floor
+that is **no longer required**, and it is deliberately kept rather than
+overlooked: it defers annotation evaluation, and stripping it from eight modules
+would turn annotations from strings back into objects — a behavior change
+anything introspecting them would see, for no functional gain. Leave it in place
+unless you have a reason that survives that sentence.
 
 ## Releasing
 

@@ -64,6 +64,20 @@ the {doc}`changelog` and check it off here.
   `make_doc` and the implicit-`Optional` defaults, which are now fixed.
   *(Shipped.)*
 
+- [x] **Drop the end-of-life Python 3.9.** `requires-python` moves to
+  `>=3.10`, the 3.9 classifier and the 3.9 CI matrix leg are removed. Python
+  3.9 reached end of life in October 2025, and carrying it was an active
+  constraint rather than a courtesy: it is why no module may use `match` or a
+  PEP 604 `X | Y` union evaluated at runtime, and why `[tool.mypy]` had to note
+  that its 3.10 target was ahead of the package's own floor. Both known
+  downstream consumers were already clear of it — pestifer requires `>=3.12`
+  and htpolynet `>=3.10` — so the floor was being held for no one in this
+  fleet. `from __future__ import annotations` is **kept** in every module: at
+  a 3.10 floor it is no longer required, but it still defers annotation
+  evaluation, and removing it from eight modules would be a behavior change
+  (annotations become objects rather than strings) with no functional gain.
+  *(Shipped.)*
+
 ## Structure & public API
 
 - [x] **Reconsider the `ycleptic/src/` package layout.** The modules were moved

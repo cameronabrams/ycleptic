@@ -5,6 +5,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.6.0] - 2026-12-29
+
 ### Removed
 - Support for Python 3.9, which reached end of life in October 2025. `requires-python` is now `>=3.10`, the 3.9 trove classifier is gone, and CI's test matrix runs 3.10–3.14. The floor was an active constraint rather than a courtesy: it barred `match` and any PEP 604 `X | Y` union evaluated at runtime, and forced `[tool.mypy]` to target a version ahead of the package's own minimum. Installing on 3.9 now resolves to 2.5.0, the last release that supports it
 

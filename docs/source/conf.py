@@ -6,7 +6,11 @@ import importlib.metadata
 project = 'ycleptic'
 release = importlib.metadata.version(project)
 version = '.'.join(release.split('.')[:2])  # major.minor
-copyright = '2023-2025, Cameron F. Abrams'
+# Sphinx substitutes %Y with the build year, so this end date maintains itself.
+# Caveat: if SOURCE_DATE_EPOCH is set in the build environment (reproducible
+# builds; conda-forge and Debian set it), Sphinx pins %Y to that epoch's year
+# instead of today's. Read the Docs does not set it.
+copyright = '2023-%Y, Cameron F. Abrams'
 author = 'cfa22@drexel.edu'
 
 # -- General configuration

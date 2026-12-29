@@ -38,9 +38,10 @@ Ycleptic is intentionally lightweight on validation and focuses on the *spec-as-
 
    Ycleptic is under active development.
 
-.. note:: 
+.. note::
 
-   Ycleptic is used in the `pestifer <https://pypi.org/project/pestifer/>`_ package.
+   Ycleptic is used in the `pestifer <https://pypi.org/project/pestifer/>`_ and
+   `htpolynet <https://pypi.org/project/htpolynet/>`_ packages.
 
 Contents
 --------
